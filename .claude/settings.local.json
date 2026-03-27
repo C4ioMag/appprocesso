@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(printf '\\\\n')",
+      "Bash(npx --yes create-vite@latest appdelei --template react-ts)",
+      "Bash(mv appdelei/* .)",
+      "Bash(mv appdelei/.* .)",
+      "Bash(rmdir appdelei:*)",
+      "Bash(npm install:*)",
+      "Bash(\"/c/Users/caios/OneDrive/Área de:*)",
+      "Bash(__NEW_LINE_fff588449db8ffe5__ cat:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
